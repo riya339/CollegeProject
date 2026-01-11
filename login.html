@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login Form</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/loginpage.css">
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="js/Loginscript.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-custom text-custom" id ="header">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="asset/images/logo.jpg" alt="Logo" width="45" height="45" class="circle-logo align-text-top">
+                <b style="font-size: 30px; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; color: rgb(34, 103, 80);">Saraswati Vidiyapeth</b>
+          <div class="collapse navbar-collapse" id="navbarText" >
+            <span class="navbar-text">
+              <button class="btn btn-info" style="margin-right: 10px;" onclick="location.href='index.html'"> << HOME </button>
+            </span>
+          </div>
+        </div>
+      </nav>
+    <div class="main">
+        <h1>Student Login</h1>
+        <h3>Enter your login credentials</h3>
+
+        <form style="text-align:left;" >
+           Email:<input type="email"id="email" class="form-control mb-2"placeholder=" Your Email address" required>
+            <span stlye="width:100%; margin-top:0.5px" id="errorEmail"></span><br>
+            Password:<input type="password" style="text-align: left;"  id="password" name="password" placeholder="Enter your Password" required>
+              <span style="width:100%; margin-top:0.5px" id="errorPassword"></span>
+
+            <div class="wrap">
+                <button type="submit">
+                    Submit
+                </button>
+            </div>
+        </form>
+        
+        <p>Not registered?
+            <a href="#" style="text-decoration: none;">
+                Create an account
+            </a>
+        </p>
+    </div>
+
+
+</body>
+
+</html>

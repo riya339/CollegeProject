@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(#a7d0e9,#e4f1f9,#c5e7fc,#84a7cb);
+  }
+
+  .circle-logo {
+    width: 65px;          
+    height: 55px;       
+    border-radius: 50%; /* This rounds the corners into a circle */
+    object-fit: cover; 
+}   
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+    color: #25638a;
+}
